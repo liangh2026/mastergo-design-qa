@@ -1,0 +1,78 @@
+schema_version: 1
+platform: Mobile
+source_image: ../assets/tokens/Token@2x.png
+mastergo_document: M-设计规范
+mastergo_document_id: "64633833472970"
+mastergo_node_id: "0:2303"
+source_observed_families:
+  - Color: [Base/color, Neutral, Function, Decorator]
+  - Font/Typography
+  - Radius
+  - Space
+  - Shadow
+validation_status: partially_verified_from_mastergo_node
+validation_note: >-
+  The selected node exposes readable token names and structural properties. Do not
+  treat repeated sample swatch styling as the actual value of each named token.
+tokens:
+  color_decorator_names:
+    token_id: null
+    name: "Decorator color token names"
+    value: [D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D1.1, D2.1, D3.1, D4.1, D5.1, D6.1, D7.1, D8.1, D9.1]
+    unit: null
+    semantic_role: named decorator palette entries; raw color values not exposed by sample swatches
+    mastergo_document_id: "64633833472970"
+    mastergo_node_id: "0:2303"
+    verified_at: "2026-11-25"
+    status: verified_names_values_pending
+  colors:
+    token_id: null
+    name: "Color semantic values"
+    value: null
+    unit: null
+    semantic_role: null
+    mastergo_document_id: "64633833472970"
+    mastergo_node_id: "0:2303"
+    verified_at: null
+    status: pending_token_value_mapping
+  typography:
+    token_id: null
+    name: "Typography scale"
+    value: null
+    unit: null
+    semantic_role: null
+    mastergo_document_id: "64633833472970"
+    mastergo_node_id: "0:2303"
+    verified_at: null
+    status: pending_full_node_extraction
+  space:
+    token_id: null
+    name: "Space scale"
+    value: null
+    unit: px
+    semantic_role: null
+    mastergo_document_id: "64633833472970"
+    mastergo_node_id: "0:2303"
+    verified_at: null
+    status: pending_full_node_extraction
+  radius:
+    token_id: null
+    name: "Radius scale"
+    value: null
+    unit: px
+    semantic_role: null
+    mastergo_document_id: "64633833472970"
+    mastergo_node_id: "0:2303"
+    verified_at: null
+    status: pending_explicit_scale_labels
+  shadow:
+    token_id: null
+    name: "Shadow recipes"
+    value: null
+    unit: null
+    semantic_role: null
+    mastergo_document_id: "64633833472970"
+    mastergo_node_id: "0:2303"
+    verified_at: null
+    status: pending_explicit_recipe_labels
+required_validation_fields: [token_id, name, value, unit, semantic_role, mastergo_document_id, mastergo_node_id, verified_at]

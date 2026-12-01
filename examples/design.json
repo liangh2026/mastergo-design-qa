@@ -1,0 +1,1 @@
+{"platform":"pc","viewport":{"width":800,"height":600},"version":"虚构示例","nodes":[{"id":"button","name":"主按钮","selector":"#button","confirmed":true,"source":"虚构示例节点","styles":{"font-size":"16px","border-radius":"8px"}}]}

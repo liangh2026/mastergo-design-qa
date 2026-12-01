@@ -1,0 +1,1 @@
+{"mcpServers":{"mastergo":{"command":"npx","args":["-y","@mastergo/vibe-mcp@latest","--url=http://127.0.0.1:30678"]},"playwright":{"command":"npx","args":["-y","@playwright/mcp@latest"]}}}

@@ -1,0 +1,6 @@
+[mcp_servers.mastergo]
+command = "npx"
+args = ["-y", "@mastergo/vibe-mcp@latest", "--url=http://127.0.0.1:30678"]
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@latest"]

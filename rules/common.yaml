@@ -1,0 +1,29 @@
+schema_version: 1
+name: mastergo-design-qa-common
+source_precedence:
+  - explicit_approved_screen_decision
+  - mastergo_structured_design
+  - verified_team_token
+  - implementation_dom_css
+  - rendered_screenshot
+  - general_ux_heuristic
+categories:
+  - DESIGN_SPEC_CONFLICT
+  - IMPLEMENTATION_MISMATCH
+  - UX_RECOMMENDATION
+  - NEEDS_CONFIRMATION
+severity: [P0, P1, P2, P3]
+dimensions:
+  - Layout
+  - Spacing
+  - Typography
+  - Color
+  - Visual Style
+  - Assets
+  - Components
+  - Interaction
+  - Responsive
+deduplication:
+  group_by: [root_cause, shared_component_or_token, same_fix]
+  require_evidence_for_shared_component_attribution: true
+reverification_status: [PASS, FAIL, BLOCKED, NOT_RECHECKED]

@@ -1,0 +1,81 @@
+schema_version: 1
+platform: PC
+source_image: ../assets/tokens/Design Token 视觉原子@2x.png
+mastergo_document: web-设计规范
+mastergo_document_id: "124064571513605"
+mastergo_node_id: "sa72731:024424"
+source_observed_families:
+  - Color: [System, Medium/neutral, Function, Decorator]
+  - Font/Typography
+  - Space
+  - Radius
+  - Shadow
+validation_status: partially_verified_from_mastergo_node
+validation_note: >-
+  Values below are transcribed from readable labels and text styles in the selected
+  MasterGo node. Spacing labels are displayed scale labels; typography values are
+  shown by the board. Color swatches and visual-only radius/shadow samples do not
+  establish semantic token values.
+tokens:
+  space_scale:
+    token_id: null
+    name: "Space scale (displayed labels)"
+    value: [2, 4, 8, 10, 12, 16, 20, 24, 30, 32, 40]
+    unit: px
+    semantic_role: spacing scale labels shown in board
+    mastergo_document_id: "124064571513605"
+    mastergo_node_id: "sa72731:024424"
+    evidence_node_ids: ["sa72731:024593", "sa72731:024633", "sa72731:024709", "sa72731:024612", "sa72731:024696", "sa72731:024638", "sa72731:024623", "sa72731:024716", "sa72731:024659", "sa72731:024617", "sa72731:024588"]
+    verified_at: "2026-11-25"
+    status: verified_displayed_labels
+  typography_regular_examples:
+    token_id: null
+    name: "Typography regular displayed samples"
+    value: ["12px/20", "14px/22", "16px/24", "18px/26", "20px/28", "24px/32", "28px/36", "32px/42"]
+    unit: px (font-size/line-height)
+    semantic_role: typography scale examples; not asserted as named tokens
+    mastergo_document_id: "124064571513605"
+    mastergo_node_id: "sa72731:024424"
+    verified_at: "2026-11-25"
+    status: verified_displayed_labels
+  typography_weight_examples:
+    token_id: null
+    name: "Typography weight labels shown in bold sample table"
+    value: [500, 600]
+    unit: CSS font-weight numeric label
+    semantic_role: displayed font-weight annotations
+    mastergo_document_id: "124064571513605"
+    mastergo_node_id: "sa72731:024424"
+    verified_at: "2026-11-25"
+    status: verified_displayed_labels
+  colors:
+    token_id: null
+    name: "Color semantic values"
+    value: null
+    unit: null
+    semantic_role: null
+    mastergo_document_id: "124064571513605"
+    mastergo_node_id: "sa72731:024424"
+    verified_at: null
+    status: pending_semantic_token_mapping
+  radius:
+    token_id: null
+    name: "Radius scale"
+    value: null
+    unit: px
+    semantic_role: null
+    mastergo_document_id: "124064571513605"
+    mastergo_node_id: "sa72731:024424"
+    verified_at: null
+    status: pending_explicit_scale_labels
+  shadow:
+    token_id: null
+    name: "Shadow recipes"
+    value: null
+    unit: null
+    semantic_role: null
+    mastergo_document_id: "124064571513605"
+    mastergo_node_id: "sa72731:024424"
+    verified_at: null
+    status: pending_explicit_recipe_labels
+required_validation_fields: [token_id, name, value, unit, semantic_role, mastergo_document_id, mastergo_node_id, verified_at]

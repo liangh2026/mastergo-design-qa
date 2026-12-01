@@ -1,0 +1,41 @@
+{
+  "platform": "pc",
+  "version": "虚构示例",
+  "rules_version": "待确认",
+  "viewport": {
+    "width": 800,
+    "height": 600
+  },
+  "issues": [
+    {
+      "id": "2ba7b6b2723c",
+      "category": "IMPLEMENTATION_MISMATCH",
+      "severity": "P2",
+      "property": "font-size",
+      "expected": "16px",
+      "actual": "14px",
+      "source": "虚构示例节点",
+      "locations": [
+        {
+          "node": "button",
+          "name": "主按钮",
+          "selector": "#button",
+          "box": [
+            20,
+            20,
+            100,
+            40
+          ],
+          "actual": "14px"
+        }
+      ],
+      "status": "待修复",
+      "suggestion": "核对并调整 font-size 至已确认预期；冲突先由设计负责人裁定。",
+      "acceptance": "font-size 与确认预期一致"
+    }
+  ],
+  "limitations": [
+    "自动检查仅覆盖已映射的 CSS 属性；交互、视觉语义及未确认 Token 需人工核验。",
+    "默认 P2 需按实际影响复核。"
+  ]
+}

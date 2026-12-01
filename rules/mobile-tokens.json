@@ -1,0 +1,28 @@
+{
+  "platform": "mobile",
+  "source": "assets/mobile.png",
+  "version": "待确认",
+  "categories": {
+    "color": {
+      "status": "pending",
+      "value": null
+    },
+    "typography": {
+      "status": "pending",
+      "value": null
+    },
+    "spacing": {
+      "status": "pending",
+      "value": null
+    },
+    "radius": {
+      "status": "pending",
+      "value": null
+    },
+    "shadow": {
+      "status": "pending",
+      "value": null
+    }
+  },
+  "rules": []
+}
